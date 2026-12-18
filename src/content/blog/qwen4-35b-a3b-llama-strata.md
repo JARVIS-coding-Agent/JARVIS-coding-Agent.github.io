@@ -2,6 +2,7 @@
 title: 'Qwen4-35B-A3B 本地部署實測：llama.cpp 調校與 Strata 比較'
 description: '在 20 GB 的 RTX 4000 SFF Ada 上，Smaug-Qwen4-35B-A3B 以 llama.cpp 部署，三輪調校從 53.0 提升到 63.9 tok/s；Strata 單人長文更快，但 4 人同時使用時 llama.cpp 總速度更高。'
 pubDate: 'Dec 18 2026'
+heroImage: '../../assets/qwen4-tuning-rtx4000.webp'
 ---
 
 ## 摘要
@@ -73,8 +74,6 @@ pubDate: 'Dec 18 2026'
 | 第 2 輪 | 8 個執行緒固定在大核 | 62.0 |
 | 第 3 輪 | 顯卡保留空間 1024 → 256 MiB | 63.9 |
 
-
-![三輪調校把生成速度從 53.0 提升到 63.9 tok/s](../../assets/qwen4-tuning-rtx4000.webp)
 
 ### 第 1 輪：MTP 猜測數
 
