@@ -1,4 +1,6 @@
 ---
+import { Image } from 'astro:assets';
+import coverSketch from '../assets/cover-sketch.jpg';
 import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
@@ -13,6 +15,13 @@ import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 	<body>
 		<Header />
 		<main>
+			<Image
+				src={coverSketch}
+				alt="AI Playground"
+				width={1120}
+				height={560}
+				class="hero-image"
+			/>
 			<h1>AI Playground</h1>
 			<p>
 				這裡寫 AI 新聞、工具、自動化跟實作。看到好用的東西就動手試，試完把做法寫下來。
@@ -24,3 +33,11 @@ import { SITE_DESCRIPTION, SITE_TITLE } from '../consts';
 		<Footer />
 	</body>
 </html>
+<style>
+	.hero-image {
+		width: 100%;
+		height: auto;
+		border-radius: 12px;
+		margin-bottom: 1.5em;
+	}
+</style>
